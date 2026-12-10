@@ -1,26 +1,10 @@
-<img src="assets/terminal.svg" alt="Terminal: whoami → Joan Perez Alvarado, AI Solution Architect y Tech Lead, construyendo Fuentia (fuentia.app)" width="100%">
+<img src="assets/terminal.svg" alt="Terminal: whoami → Joan Perez Alvarado, AI Solution Architect y Tech Lead" width="100%">
 
 ```console
 $ cat about.txt
 ```
 
 Diseño y construyo productos con IA de punta a punta, desde la arquitectura hasta el despliegue: RAG, aplicaciones con LLM, APIs y microservicios. Lidero equipos técnicos en proyectos de transformación digital.
-
-```console
-$ cat fuentia/features.diff
-```
-
-```diff
-+ respuestas con citas · búsqueda híbrida (pgvector + full-text, RRF)
-+ el servidor valida cada cita: el modelo no inventa fuentes
-+ aislamiento entre clientes · Postgres RLS, keys por notebook, tests en CI
-+ widget embebible · Preact en Shadow DOM, ~13 KB, streaming SSE
-+ tiendas online · catálogos por API y recomendaciones en carrusel
-+ producción propia · Docker, Caddy, CD con GitHub Actions, backups
-```
-
-> [!TIP]
-> **[fuentia.app](https://fuentia.app)**: asistentes RAG que cada cliente integra en su web con un widget, o por API.
 
 ```console
 $ cat ~/.stack.yml
